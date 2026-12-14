@@ -1,0 +1,5 @@
+[[redirects]]
+  from = "https://emeraldztechsolutions.netlify.app/*"
+  to = "https://emeraldztechsolutions.in/:splat"
+  status = 301
+  force = true
